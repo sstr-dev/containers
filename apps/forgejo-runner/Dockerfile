@@ -9,7 +9,7 @@ ARG TARGETARCH
 COPY --from=ghcr.io/fluxcd/flux-cli:v2.10.1 /usr/local/bin/flux /usr/local/bin/flux
 COPY --from=docker.io/alpine/helm:4.3.2 /usr/bin/helm /usr/local/bin/helm
 COPY --from=ghcr.io/sigstore/cosign/cosign:v3.1.4 /ko-app/cosign /usr/local/bin/cosign
-COPY --from=ghcr.io/home-operations/flate:0.8.0 /flate /usr/local/bin/flate
+COPY --from=ghcr.io/home-operations/flate:0.8.2 /flate /usr/local/bin/flate
 COPY --from=ghcr.io/perfectra1n/fjo:0.3.1 /usr/local/bin/fjo /usr/local/bin/fjo
 
 # hadolint ignore=DL3008,DL3015
