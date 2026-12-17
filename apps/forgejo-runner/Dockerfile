@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # Job image for the Forgejo runner (runner-k8s-plugin).
-FROM docker.io/gitea/runner-images:ubuntu-26.04@sha256:87bc20d747c76f1415d20a71ad4708f174c52ba59d158393b9dd237fe13b7182
+FROM docker.io/gitea/runner-images:ubuntu-26.04@sha256:84d1dc7112959c55e75b4c91d6c8877d2a03a8bdbe7f0d3fdcd2b54924dd90ce
 
 ARG TARGETARCH
 
