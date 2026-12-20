@@ -6,7 +6,7 @@ variable "APP" {
 
 variable "VERSION" {
   // renovate: datasource=github-releases depName=manyfold3d/manyfold
-  default = "0.155.0"
+  default = "0.156.0"
 }
 
 variable "SOURCE" {
